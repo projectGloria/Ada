@@ -22,3 +22,7 @@ uuid = { version = "1", features = ["v4", "v5"] }
 
 [target."cfg(windows)".dependencies]
 rfd = { version = "0.15", default-features = false }
+
+[[bin]]
+name = "Ada"
+path = "src/main.rs"
